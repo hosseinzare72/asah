@@ -1,0 +1,45 @@
+{
+  "game": "Hokm / standard 52-card deck",
+  "card_count": 52,
+  "jokers": 0,
+  "card_size_px": [
+    740,
+    1230
+  ],
+  "format": "PNG RGB",
+  "ranks": [
+    "A",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "J",
+    "Q",
+    "K"
+  ],
+  "suits": {
+    "spades": {
+      "symbol": "♠",
+      "persian": "پیک"
+    },
+    "hearts": {
+      "symbol": "♥",
+      "persian": "دل"
+    },
+    "diamonds": {
+      "symbol": "♦",
+      "persian": "خشت"
+    },
+    "clubs": {
+      "symbol": "♣",
+      "persian": "گشنیز"
+    }
+  },
+  "style": "Persian royal court artwork based on the four user-provided references",
+  "notes": "Number cards and missing suit variants were completed from a unified ornate parchment template. J, Q and K portraits derive from the supplied Jack, Queen and King references."
+}
